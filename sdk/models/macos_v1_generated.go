@@ -192,15 +192,330 @@ type MacOSV1FeedResponse struct {
 				Cve202444205  bool `json:"CVE-2024-44205"`
 				Cve20246387   bool `json:"CVE-2024-6387"`
 				Cve202543300  bool `json:"CVE-2025-43300,omitempty"`
-				Cve2026111497 bool `json:"CVE-2026-111497,omitempty"`
-				Cve2026113960 bool `json:"CVE-2026-113960"`
-				Cve2026113961 bool `json:"CVE-2026-113961"`
-				Cve2026113964 bool `json:"CVE-2026-113964"`
-				Cve2026113965 bool `json:"CVE-2026-113965"`
-				Cve2026113968 bool `json:"CVE-2026-113968"`
-				Cve2026113969 bool `json:"CVE-2026-113969"`
-				Cve2026113970 bool `json:"CVE-2026-113970"`
+				Cve2026112411 bool `json:"CVE-2026-112411"`
+				Cve2026112412 bool `json:"CVE-2026-112412"`
+				Cve2026112419 bool `json:"CVE-2026-112419"`
+				Cve2026112420 bool `json:"CVE-2026-112420"`
+				Cve2026112422 bool `json:"CVE-2026-112422"`
+				Cve2026112431 bool `json:"CVE-2026-112431"`
+				Cve2026112435 bool `json:"CVE-2026-112435"`
+				Cve2026112436 bool `json:"CVE-2026-112436"`
+				Cve2026112439 bool `json:"CVE-2026-112439"`
+				Cve2026112445 bool `json:"CVE-2026-112445"`
+				Cve2026112450 bool `json:"CVE-2026-112450"`
+				Cve2026112452 bool `json:"CVE-2026-112452"`
+				Cve2026112458 bool `json:"CVE-2026-112458"`
+				Cve2026112460 bool `json:"CVE-2026-112460"`
+				Cve2026112461 bool `json:"CVE-2026-112461"`
+				Cve2026112463 bool `json:"CVE-2026-112463"`
+				Cve2026112489 bool `json:"CVE-2026-112489"`
+				Cve2026112490 bool `json:"CVE-2026-112490"`
+				Cve2026112509 bool `json:"CVE-2026-112509"`
+				Cve2026112527 bool `json:"CVE-2026-112527"`
+				Cve2026112528 bool `json:"CVE-2026-112528"`
+				Cve2026112549 bool `json:"CVE-2026-112549"`
+				Cve2026112573 bool `json:"CVE-2026-112573"`
+				Cve2026112574 bool `json:"CVE-2026-112574"`
+				Cve2026112578 bool `json:"CVE-2026-112578"`
+				Cve2026112579 bool `json:"CVE-2026-112579"`
+				Cve2026112580 bool `json:"CVE-2026-112580"`
+				Cve2026112581 bool `json:"CVE-2026-112581"`
+				Cve2026112583 bool `json:"CVE-2026-112583"`
+				Cve2026112584 bool `json:"CVE-2026-112584"`
+				Cve2026112586 bool `json:"CVE-2026-112586"`
+				Cve2026112587 bool `json:"CVE-2026-112587"`
+				Cve2026112588 bool `json:"CVE-2026-112588"`
+				Cve2026112589 bool `json:"CVE-2026-112589"`
+				Cve2026112590 bool `json:"CVE-2026-112590"`
+				Cve2026112591 bool `json:"CVE-2026-112591"`
+				Cve2026112592 bool `json:"CVE-2026-112592"`
+				Cve2026112597 bool `json:"CVE-2026-112597"`
+				Cve2026112631 bool `json:"CVE-2026-112631"`
+				Cve2026112636 bool `json:"CVE-2026-112636"`
+				Cve2026112641 bool `json:"CVE-2026-112641"`
+				Cve2026112644 bool `json:"CVE-2026-112644"`
+				Cve2026112645 bool `json:"CVE-2026-112645"`
+				Cve2026112648 bool `json:"CVE-2026-112648"`
+				Cve2026112649 bool `json:"CVE-2026-112649"`
+				Cve2026112650 bool `json:"CVE-2026-112650"`
+				Cve2026112657 bool `json:"CVE-2026-112657"`
+				Cve2026112661 bool `json:"CVE-2026-112661"`
+				Cve2026112663 bool `json:"CVE-2026-112663"`
+				Cve2026112664 bool `json:"CVE-2026-112664"`
+				Cve2026112667 bool `json:"CVE-2026-112667"`
+				Cve2026112674 bool `json:"CVE-2026-112674"`
+				Cve2026112694 bool `json:"CVE-2026-112694"`
+				Cve2026113882 bool `json:"CVE-2026-113882"`
+				Cve2026113884 bool `json:"CVE-2026-113884"`
+				Cve2026113885 bool `json:"CVE-2026-113885"`
+				Cve2026113887 bool `json:"CVE-2026-113887"`
+				Cve2026113888 bool `json:"CVE-2026-113888"`
+				Cve2026113889 bool `json:"CVE-2026-113889"`
+				Cve2026113890 bool `json:"CVE-2026-113890"`
+				Cve2026113891 bool `json:"CVE-2026-113891"`
+				Cve2026113892 bool `json:"CVE-2026-113892"`
+				Cve2026113893 bool `json:"CVE-2026-113893"`
+				Cve2026113894 bool `json:"CVE-2026-113894"`
+				Cve2026113916 bool `json:"CVE-2026-113916"`
+				Cve2026113917 bool `json:"CVE-2026-113917"`
+				Cve2026113918 bool `json:"CVE-2026-113918"`
+				Cve2026113920 bool `json:"CVE-2026-113920"`
+				Cve2026113921 bool `json:"CVE-2026-113921"`
+				Cve2026113923 bool `json:"CVE-2026-113923"`
+				Cve2026113925 bool `json:"CVE-2026-113925"`
+				Cve2026113926 bool `json:"CVE-2026-113926"`
+				Cve2026113927 bool `json:"CVE-2026-113927"`
+				Cve2026113928 bool `json:"CVE-2026-113928"`
+				Cve2026113929 bool `json:"CVE-2026-113929"`
+				Cve2026113930 bool `json:"CVE-2026-113930"`
+				Cve2026113931 bool `json:"CVE-2026-113931"`
+				Cve2026113959 bool `json:"CVE-2026-113959"`
+				Cve2026113962 bool `json:"CVE-2026-113962"`
+				Cve2026113973 bool `json:"CVE-2026-113973"`
+				Cve2026113974 bool `json:"CVE-2026-113974"`
+				Cve2026113975 bool `json:"CVE-2026-113975"`
+				Cve2026113977 bool `json:"CVE-2026-113977"`
+				Cve2026113980 bool `json:"CVE-2026-113980"`
+				Cve2026113988 bool `json:"CVE-2026-113988"`
+				Cve2026113990 bool `json:"CVE-2026-113990"`
+				Cve2026113992 bool `json:"CVE-2026-113992"`
+				Cve2026113993 bool `json:"CVE-2026-113993"`
+				Cve2026113996 bool `json:"CVE-2026-113996"`
+				Cve2026113998 bool `json:"CVE-2026-113998"`
+				Cve2026113999 bool `json:"CVE-2026-113999"`
+				Cve2026114001 bool `json:"CVE-2026-114001"`
+				Cve2026114002 bool `json:"CVE-2026-114002"`
+				Cve2026114003 bool `json:"CVE-2026-114003"`
+				Cve2026114006 bool `json:"CVE-2026-114006"`
+				Cve2026114007 bool `json:"CVE-2026-114007"`
+				Cve2026114008 bool `json:"CVE-2026-114008"`
+				Cve2026114009 bool `json:"CVE-2026-114009"`
+				Cve2026114013 bool `json:"CVE-2026-114013"`
+				Cve2026114014 bool `json:"CVE-2026-114014"`
+				Cve2026114015 bool `json:"CVE-2026-114015"`
+				Cve2026114016 bool `json:"CVE-2026-114016"`
+				Cve2026114017 bool `json:"CVE-2026-114017"`
+				Cve2026114018 bool `json:"CVE-2026-114018"`
+				Cve2026114024 bool `json:"CVE-2026-114024"`
+				Cve2026125350 bool `json:"CVE-2026-125350,omitempty"`
+				Cve2026132288 bool `json:"CVE-2026-132288"`
+				Cve2026132289 bool `json:"CVE-2026-132289"`
+				Cve2026132292 bool `json:"CVE-2026-132292"`
+				Cve2026132298 bool `json:"CVE-2026-132298"`
+				Cve2026132301 bool `json:"CVE-2026-132301"`
+				Cve2026132304 bool `json:"CVE-2026-132304"`
+				Cve2026132305 bool `json:"CVE-2026-132305"`
+				Cve2026132306 bool `json:"CVE-2026-132306"`
+				Cve2026132307 bool `json:"CVE-2026-132307"`
+				Cve2026132308 bool `json:"CVE-2026-132308"`
+				Cve2026132309 bool `json:"CVE-2026-132309"`
+				Cve2026132312 bool `json:"CVE-2026-132312"`
+				Cve2026132313 bool `json:"CVE-2026-132313"`
+				Cve2026132314 bool `json:"CVE-2026-132314"`
+				Cve2026132316 bool `json:"CVE-2026-132316"`
+				Cve2026132317 bool `json:"CVE-2026-132317"`
+				Cve2026132318 bool `json:"CVE-2026-132318"`
+				Cve2026132320 bool `json:"CVE-2026-132320"`
+				Cve2026132322 bool `json:"CVE-2026-132322"`
+				Cve2026132323 bool `json:"CVE-2026-132323"`
+				Cve2026132324 bool `json:"CVE-2026-132324"`
+				Cve2026132325 bool `json:"CVE-2026-132325"`
+				Cve2026132327 bool `json:"CVE-2026-132327"`
+				Cve2026132330 bool `json:"CVE-2026-132330"`
+				Cve2026132331 bool `json:"CVE-2026-132331"`
+				Cve2026132332 bool `json:"CVE-2026-132332"`
+				Cve2026132333 bool `json:"CVE-2026-132333"`
+				Cve2026132334 bool `json:"CVE-2026-132334"`
+				Cve2026132335 bool `json:"CVE-2026-132335"`
+				Cve2026132336 bool `json:"CVE-2026-132336"`
+				Cve2026132337 bool `json:"CVE-2026-132337"`
+				Cve2026132338 bool `json:"CVE-2026-132338"`
+				Cve2026132339 bool `json:"CVE-2026-132339"`
+				Cve2026132342 bool `json:"CVE-2026-132342"`
+				Cve2026132343 bool `json:"CVE-2026-132343"`
+				Cve2026132344 bool `json:"CVE-2026-132344"`
+				Cve2026132346 bool `json:"CVE-2026-132346"`
+				Cve2026132348 bool `json:"CVE-2026-132348"`
+				Cve2026132349 bool `json:"CVE-2026-132349"`
+				Cve2026132350 bool `json:"CVE-2026-132350"`
+				Cve2026132352 bool `json:"CVE-2026-132352"`
+				Cve2026132353 bool `json:"CVE-2026-132353"`
+				Cve2026132354 bool `json:"CVE-2026-132354"`
+				Cve2026132355 bool `json:"CVE-2026-132355"`
+				Cve2026132356 bool `json:"CVE-2026-132356"`
+				Cve2026132357 bool `json:"CVE-2026-132357"`
+				Cve2026132358 bool `json:"CVE-2026-132358"`
+				Cve2026132360 bool `json:"CVE-2026-132360"`
+				Cve2026132361 bool `json:"CVE-2026-132361"`
+				Cve2026132362 bool `json:"CVE-2026-132362"`
+				Cve2026132364 bool `json:"CVE-2026-132364"`
+				Cve2026132365 bool `json:"CVE-2026-132365"`
+				Cve2026132366 bool `json:"CVE-2026-132366"`
+				Cve2026132367 bool `json:"CVE-2026-132367"`
+				Cve2026132368 bool `json:"CVE-2026-132368"`
+				Cve2026132369 bool `json:"CVE-2026-132369"`
+				Cve2026132370 bool `json:"CVE-2026-132370"`
+				Cve2026132374 bool `json:"CVE-2026-132374"`
+				Cve2026132375 bool `json:"CVE-2026-132375"`
+				Cve2026132382 bool `json:"CVE-2026-132382"`
+				Cve2026132386 bool `json:"CVE-2026-132386"`
+				Cve2026132387 bool `json:"CVE-2026-132387"`
+				Cve2026132399 bool `json:"CVE-2026-132399"`
+				Cve2026132400 bool `json:"CVE-2026-132400"`
+				Cve2026132401 bool `json:"CVE-2026-132401"`
+				Cve2026132402 bool `json:"CVE-2026-132402"`
+				Cve2026132403 bool `json:"CVE-2026-132403"`
+				Cve2026132404 bool `json:"CVE-2026-132404"`
+				Cve2026132405 bool `json:"CVE-2026-132405"`
+				Cve2026132406 bool `json:"CVE-2026-132406"`
+				Cve2026132407 bool `json:"CVE-2026-132407"`
+				Cve2026132408 bool `json:"CVE-2026-132408"`
+				Cve2026132409 bool `json:"CVE-2026-132409"`
+				Cve2026132410 bool `json:"CVE-2026-132410"`
+				Cve2026132411 bool `json:"CVE-2026-132411"`
+				Cve2026132414 bool `json:"CVE-2026-132414"`
+				Cve2026132415 bool `json:"CVE-2026-132415"`
+				Cve2026132416 bool `json:"CVE-2026-132416"`
+				Cve2026132418 bool `json:"CVE-2026-132418"`
+				Cve2026132420 bool `json:"CVE-2026-132420"`
+				Cve2026132421 bool `json:"CVE-2026-132421"`
+				Cve2026132424 bool `json:"CVE-2026-132424"`
+				Cve2026132426 bool `json:"CVE-2026-132426"`
+				Cve2026132427 bool `json:"CVE-2026-132427"`
+				Cve2026132429 bool `json:"CVE-2026-132429"`
+				Cve2026132430 bool `json:"CVE-2026-132430"`
+				Cve2026132434 bool `json:"CVE-2026-132434"`
+				Cve2026132436 bool `json:"CVE-2026-132436"`
+				Cve2026132437 bool `json:"CVE-2026-132437"`
+				Cve2026132438 bool `json:"CVE-2026-132438"`
+				Cve2026132439 bool `json:"CVE-2026-132439"`
+				Cve2026132441 bool `json:"CVE-2026-132441"`
+				Cve2026132442 bool `json:"CVE-2026-132442"`
+				Cve2026132443 bool `json:"CVE-2026-132443"`
+				Cve2026132444 bool `json:"CVE-2026-132444"`
+				Cve2026132445 bool `json:"CVE-2026-132445"`
+				Cve2026132447 bool `json:"CVE-2026-132447"`
+				Cve2026132448 bool `json:"CVE-2026-132448"`
+				Cve2026132450 bool `json:"CVE-2026-132450"`
+				Cve2026132452 bool `json:"CVE-2026-132452"`
+				Cve2026132453 bool `json:"CVE-2026-132453"`
+				Cve2026132454 bool `json:"CVE-2026-132454"`
+				Cve2026132456 bool `json:"CVE-2026-132456"`
+				Cve2026132457 bool `json:"CVE-2026-132457"`
+				Cve2026132458 bool `json:"CVE-2026-132458"`
+				Cve2026132459 bool `json:"CVE-2026-132459"`
+				Cve2026132460 bool `json:"CVE-2026-132460"`
+				Cve2026132463 bool `json:"CVE-2026-132463"`
+				Cve2026132464 bool `json:"CVE-2026-132464"`
+				Cve2026132465 bool `json:"CVE-2026-132465"`
+				Cve2026132466 bool `json:"CVE-2026-132466"`
+				Cve2026132467 bool `json:"CVE-2026-132467"`
+				Cve2026132470 bool `json:"CVE-2026-132470"`
+				Cve2026132471 bool `json:"CVE-2026-132471"`
+				Cve2026132473 bool `json:"CVE-2026-132473"`
+				Cve2026132474 bool `json:"CVE-2026-132474"`
+				Cve2026132477 bool `json:"CVE-2026-132477"`
+				Cve2026132480 bool `json:"CVE-2026-132480"`
+				Cve2026132483 bool `json:"CVE-2026-132483"`
+				Cve2026132484 bool `json:"CVE-2026-132484"`
+				Cve2026132485 bool `json:"CVE-2026-132485"`
+				Cve2026132486 bool `json:"CVE-2026-132486"`
+				Cve2026132487 bool `json:"CVE-2026-132487"`
+				Cve2026132488 bool `json:"CVE-2026-132488"`
+				Cve2026132490 bool `json:"CVE-2026-132490"`
+				Cve2026132491 bool `json:"CVE-2026-132491"`
+				Cve2026132508 bool `json:"CVE-2026-132508"`
+				Cve2026132509 bool `json:"CVE-2026-132509"`
+				Cve2026132510 bool `json:"CVE-2026-132510"`
+				Cve2026132511 bool `json:"CVE-2026-132511"`
+				Cve2026132512 bool `json:"CVE-2026-132512"`
+				Cve2026132513 bool `json:"CVE-2026-132513"`
+				Cve2026132514 bool `json:"CVE-2026-132514"`
+				Cve2026132515 bool `json:"CVE-2026-132515"`
+				Cve2026132517 bool `json:"CVE-2026-132517"`
+				Cve2026132518 bool `json:"CVE-2026-132518"`
+				Cve2026132519 bool `json:"CVE-2026-132519"`
+				Cve2026132520 bool `json:"CVE-2026-132520"`
+				Cve2026132521 bool `json:"CVE-2026-132521"`
+				Cve2026132522 bool `json:"CVE-2026-132522"`
+				Cve2026132524 bool `json:"CVE-2026-132524"`
+				Cve2026132525 bool `json:"CVE-2026-132525"`
+				Cve2026132526 bool `json:"CVE-2026-132526"`
+				Cve2026132527 bool `json:"CVE-2026-132527"`
+				Cve2026132528 bool `json:"CVE-2026-132528"`
+				Cve2026132530 bool `json:"CVE-2026-132530"`
+				Cve2026132531 bool `json:"CVE-2026-132531"`
+				Cve2026132533 bool `json:"CVE-2026-132533"`
+				Cve2026132534 bool `json:"CVE-2026-132534"`
+				Cve2026132537 bool `json:"CVE-2026-132537"`
+				Cve2026132539 bool `json:"CVE-2026-132539"`
+				Cve2026132542 bool `json:"CVE-2026-132542"`
+				Cve2026132543 bool `json:"CVE-2026-132543"`
+				Cve2026132544 bool `json:"CVE-2026-132544"`
+				Cve2026132546 bool `json:"CVE-2026-132546"`
+				Cve2026132549 bool `json:"CVE-2026-132549"`
+				Cve2026132551 bool `json:"CVE-2026-132551"`
+				Cve2026132552 bool `json:"CVE-2026-132552"`
+				Cve2026132553 bool `json:"CVE-2026-132553"`
+				Cve2026132554 bool `json:"CVE-2026-132554"`
+				Cve2026132555 bool `json:"CVE-2026-132555"`
+				Cve2026132556 bool `json:"CVE-2026-132556"`
+				Cve2026132557 bool `json:"CVE-2026-132557"`
+				Cve2026145375 bool `json:"CVE-2026-145375"`
+				Cve2026145376 bool `json:"CVE-2026-145376"`
+				Cve2026145377 bool `json:"CVE-2026-145377"`
+				Cve2026145378 bool `json:"CVE-2026-145378"`
+				Cve2026145379 bool `json:"CVE-2026-145379"`
+				Cve2026145380 bool `json:"CVE-2026-145380"`
+				Cve2026145381 bool `json:"CVE-2026-145381"`
+				Cve2026145383 bool `json:"CVE-2026-145383"`
+				Cve2026145385 bool `json:"CVE-2026-145385"`
+				Cve2026145386 bool `json:"CVE-2026-145386"`
+				Cve2026145387 bool `json:"CVE-2026-145387"`
+				Cve2026145389 bool `json:"CVE-2026-145389"`
+				Cve2026145390 bool `json:"CVE-2026-145390"`
+				Cve2026145391 bool `json:"CVE-2026-145391"`
+				Cve2026145392 bool `json:"CVE-2026-145392"`
+				Cve2026145393 bool `json:"CVE-2026-145393"`
+				Cve2026145396 bool `json:"CVE-2026-145396"`
+				Cve2026145397 bool `json:"CVE-2026-145397"`
+				Cve2026145398 bool `json:"CVE-2026-145398"`
+				Cve2026145400 bool `json:"CVE-2026-145400"`
+				Cve2026145401 bool `json:"CVE-2026-145401"`
+				Cve2026145402 bool `json:"CVE-2026-145402"`
+				Cve2026145403 bool `json:"CVE-2026-145403"`
+				Cve2026145404 bool `json:"CVE-2026-145404"`
+				Cve2026145405 bool `json:"CVE-2026-145405"`
+				Cve2026145406 bool `json:"CVE-2026-145406"`
+				Cve2026145407 bool `json:"CVE-2026-145407"`
+				Cve2026145409 bool `json:"CVE-2026-145409"`
+				Cve2026145410 bool `json:"CVE-2026-145410"`
+				Cve2026145411 bool `json:"CVE-2026-145411"`
+				Cve2026145412 bool `json:"CVE-2026-145412"`
+				Cve2026145415 bool `json:"CVE-2026-145415"`
+				Cve2026145416 bool `json:"CVE-2026-145416"`
+				Cve2026145417 bool `json:"CVE-2026-145417"`
+				Cve2026145419 bool `json:"CVE-2026-145419"`
+				Cve2026145420 bool `json:"CVE-2026-145420"`
+				Cve2026145421 bool `json:"CVE-2026-145421"`
+				Cve2026145424 bool `json:"CVE-2026-145424"`
+				Cve2026145426 bool `json:"CVE-2026-145426"`
+				Cve2026145427 bool `json:"CVE-2026-145427"`
+				Cve2026145430 bool `json:"CVE-2026-145430"`
+				Cve2026145436 bool `json:"CVE-2026-145436"`
+				Cve2026145439 bool `json:"CVE-2026-145439"`
+				Cve2026145441 bool `json:"CVE-2026-145441"`
+				Cve2026145442 bool `json:"CVE-2026-145442"`
+				Cve202643761  bool `json:"CVE-2026-43761"`
+				Cve202664706  bool `json:"CVE-2026-64706"`
+				Cve202665386  bool `json:"CVE-2026-65386"`
+				Cve202665387  bool `json:"CVE-2026-65387"`
+				Cve202665394  bool `json:"CVE-2026-65394"`
 				Cve202665400  bool `json:"CVE-2026-65400,omitempty"`
+				Cve202684557  bool `json:"CVE-2026-84557"`
+				Cve202684608  bool `json:"CVE-2026-84608"`
+				Cve202686869  bool `json:"CVE-2026-86869"`
+				Cve202686982  bool `json:"CVE-2026-86982"`
 			} `json:"CVEs"`
 			ExpirationDate   time.Time `json:"ExpirationDate"`
 			ProductVersion   string    `json:"ProductVersion"`
@@ -2485,11 +2800,16 @@ type MacOSV1FeedResponse struct {
 				Cve20259086   bool `json:"CVE-2025-9086"`
 				Cve2026111497 bool `json:"CVE-2026-111497,omitempty"`
 				Cve2026112410 bool `json:"CVE-2026-112410"`
+				Cve2026112411 bool `json:"CVE-2026-112411"`
+				Cve2026112412 bool `json:"CVE-2026-112412"`
 				Cve2026112413 bool `json:"CVE-2026-112413"`
 				Cve2026112414 bool `json:"CVE-2026-112414"`
 				Cve2026112415 bool `json:"CVE-2026-112415"`
 				Cve2026112416 bool `json:"CVE-2026-112416"`
+				Cve2026112419 bool `json:"CVE-2026-112419"`
+				Cve2026112420 bool `json:"CVE-2026-112420"`
 				Cve2026112421 bool `json:"CVE-2026-112421"`
+				Cve2026112422 bool `json:"CVE-2026-112422"`
 				Cve2026112423 bool `json:"CVE-2026-112423"`
 				Cve2026112424 bool `json:"CVE-2026-112424"`
 				Cve2026112425 bool `json:"CVE-2026-112425"`
@@ -2497,26 +2817,37 @@ type MacOSV1FeedResponse struct {
 				Cve2026112428 bool `json:"CVE-2026-112428"`
 				Cve2026112429 bool `json:"CVE-2026-112429"`
 				Cve2026112430 bool `json:"CVE-2026-112430"`
+				Cve2026112431 bool `json:"CVE-2026-112431"`
 				Cve2026112432 bool `json:"CVE-2026-112432"`
 				Cve2026112434 bool `json:"CVE-2026-112434"`
+				Cve2026112435 bool `json:"CVE-2026-112435"`
+				Cve2026112436 bool `json:"CVE-2026-112436"`
 				Cve2026112437 bool `json:"CVE-2026-112437"`
 				Cve2026112438 bool `json:"CVE-2026-112438"`
+				Cve2026112439 bool `json:"CVE-2026-112439"`
 				Cve2026112441 bool `json:"CVE-2026-112441"`
 				Cve2026112442 bool `json:"CVE-2026-112442"`
 				Cve2026112443 bool `json:"CVE-2026-112443"`
 				Cve2026112444 bool `json:"CVE-2026-112444"`
+				Cve2026112445 bool `json:"CVE-2026-112445"`
 				Cve2026112446 bool `json:"CVE-2026-112446"`
 				Cve2026112447 bool `json:"CVE-2026-112447"`
+				Cve2026112448 bool `json:"CVE-2026-112448"`
 				Cve2026112449 bool `json:"CVE-2026-112449"`
+				Cve2026112450 bool `json:"CVE-2026-112450"`
 				Cve2026112451 bool `json:"CVE-2026-112451"`
+				Cve2026112452 bool `json:"CVE-2026-112452"`
 				Cve2026112453 bool `json:"CVE-2026-112453"`
 				Cve2026112454 bool `json:"CVE-2026-112454"`
 				Cve2026112455 bool `json:"CVE-2026-112455"`
 				Cve2026112456 bool `json:"CVE-2026-112456"`
 				Cve2026112457 bool `json:"CVE-2026-112457"`
+				Cve2026112458 bool `json:"CVE-2026-112458"`
 				Cve2026112459 bool `json:"CVE-2026-112459"`
+				Cve2026112460 bool `json:"CVE-2026-112460"`
 				Cve2026112461 bool `json:"CVE-2026-112461"`
 				Cve2026112462 bool `json:"CVE-2026-112462"`
+				Cve2026112463 bool `json:"CVE-2026-112463"`
 				Cve2026112464 bool `json:"CVE-2026-112464"`
 				Cve2026112465 bool `json:"CVE-2026-112465"`
 				Cve2026112466 bool `json:"CVE-2026-112466"`
@@ -2541,6 +2872,8 @@ type MacOSV1FeedResponse struct {
 				Cve2026112486 bool `json:"CVE-2026-112486"`
 				Cve2026112487 bool `json:"CVE-2026-112487"`
 				Cve2026112488 bool `json:"CVE-2026-112488"`
+				Cve2026112489 bool `json:"CVE-2026-112489"`
+				Cve2026112490 bool `json:"CVE-2026-112490"`
 				Cve2026112491 bool `json:"CVE-2026-112491"`
 				Cve2026112492 bool `json:"CVE-2026-112492"`
 				Cve2026112493 bool `json:"CVE-2026-112493"`
@@ -2555,6 +2888,7 @@ type MacOSV1FeedResponse struct {
 				Cve2026112505 bool `json:"CVE-2026-112505"`
 				Cve2026112506 bool `json:"CVE-2026-112506"`
 				Cve2026112508 bool `json:"CVE-2026-112508"`
+				Cve2026112509 bool `json:"CVE-2026-112509"`
 				Cve2026112510 bool `json:"CVE-2026-112510"`
 				Cve2026112511 bool `json:"CVE-2026-112511"`
 				Cve2026112512 bool `json:"CVE-2026-112512"`
@@ -2571,6 +2905,8 @@ type MacOSV1FeedResponse struct {
 				Cve2026112524 bool `json:"CVE-2026-112524"`
 				Cve2026112525 bool `json:"CVE-2026-112525"`
 				Cve2026112526 bool `json:"CVE-2026-112526"`
+				Cve2026112527 bool `json:"CVE-2026-112527"`
+				Cve2026112528 bool `json:"CVE-2026-112528"`
 				Cve2026112529 bool `json:"CVE-2026-112529"`
 				Cve2026112530 bool `json:"CVE-2026-112530"`
 				Cve2026112531 bool `json:"CVE-2026-112531"`
@@ -2590,6 +2926,7 @@ type MacOSV1FeedResponse struct {
 				Cve2026112545 bool `json:"CVE-2026-112545"`
 				Cve2026112546 bool `json:"CVE-2026-112546"`
 				Cve2026112548 bool `json:"CVE-2026-112548"`
+				Cve2026112549 bool `json:"CVE-2026-112549"`
 				Cve2026112550 bool `json:"CVE-2026-112550"`
 				Cve2026112551 bool `json:"CVE-2026-112551"`
 				Cve2026112552 bool `json:"CVE-2026-112552"`
@@ -2611,12 +2948,28 @@ type MacOSV1FeedResponse struct {
 				Cve2026112569 bool `json:"CVE-2026-112569"`
 				Cve2026112570 bool `json:"CVE-2026-112570"`
 				Cve2026112571 bool `json:"CVE-2026-112571"`
+				Cve2026112573 bool `json:"CVE-2026-112573"`
+				Cve2026112574 bool `json:"CVE-2026-112574"`
 				Cve2026112575 bool `json:"CVE-2026-112575"`
 				Cve2026112576 bool `json:"CVE-2026-112576"`
 				Cve2026112577 bool `json:"CVE-2026-112577"`
+				Cve2026112578 bool `json:"CVE-2026-112578"`
+				Cve2026112579 bool `json:"CVE-2026-112579"`
+				Cve2026112580 bool `json:"CVE-2026-112580"`
+				Cve2026112581 bool `json:"CVE-2026-112581"`
+				Cve2026112583 bool `json:"CVE-2026-112583"`
+				Cve2026112584 bool `json:"CVE-2026-112584"`
+				Cve2026112586 bool `json:"CVE-2026-112586"`
+				Cve2026112587 bool `json:"CVE-2026-112587"`
+				Cve2026112588 bool `json:"CVE-2026-112588"`
+				Cve2026112589 bool `json:"CVE-2026-112589"`
+				Cve2026112590 bool `json:"CVE-2026-112590"`
+				Cve2026112591 bool `json:"CVE-2026-112591"`
+				Cve2026112592 bool `json:"CVE-2026-112592"`
 				Cve2026112593 bool `json:"CVE-2026-112593"`
 				Cve2026112595 bool `json:"CVE-2026-112595"`
 				Cve2026112596 bool `json:"CVE-2026-112596"`
+				Cve2026112597 bool `json:"CVE-2026-112597"`
 				Cve2026112599 bool `json:"CVE-2026-112599"`
 				Cve2026112601 bool `json:"CVE-2026-112601"`
 				Cve2026112604 bool `json:"CVE-2026-112604"`
@@ -2641,32 +2994,46 @@ type MacOSV1FeedResponse struct {
 				Cve2026112628 bool `json:"CVE-2026-112628"`
 				Cve2026112629 bool `json:"CVE-2026-112629"`
 				Cve2026112630 bool `json:"CVE-2026-112630"`
+				Cve2026112631 bool `json:"CVE-2026-112631"`
 				Cve2026112632 bool `json:"CVE-2026-112632"`
 				Cve2026112633 bool `json:"CVE-2026-112633"`
 				Cve2026112634 bool `json:"CVE-2026-112634"`
+				Cve2026112636 bool `json:"CVE-2026-112636"`
 				Cve2026112637 bool `json:"CVE-2026-112637"`
 				Cve2026112638 bool `json:"CVE-2026-112638"`
 				Cve2026112639 bool `json:"CVE-2026-112639"`
 				Cve2026112640 bool `json:"CVE-2026-112640"`
+				Cve2026112641 bool `json:"CVE-2026-112641"`
 				Cve2026112642 bool `json:"CVE-2026-112642"`
+				Cve2026112644 bool `json:"CVE-2026-112644"`
+				Cve2026112645 bool `json:"CVE-2026-112645"`
 				Cve2026112647 bool `json:"CVE-2026-112647"`
+				Cve2026112648 bool `json:"CVE-2026-112648"`
+				Cve2026112649 bool `json:"CVE-2026-112649"`
+				Cve2026112650 bool `json:"CVE-2026-112650"`
 				Cve2026112651 bool `json:"CVE-2026-112651"`
 				Cve2026112652 bool `json:"CVE-2026-112652"`
 				Cve2026112653 bool `json:"CVE-2026-112653"`
 				Cve2026112654 bool `json:"CVE-2026-112654"`
 				Cve2026112655 bool `json:"CVE-2026-112655"`
 				Cve2026112656 bool `json:"CVE-2026-112656"`
+				Cve2026112657 bool `json:"CVE-2026-112657"`
 				Cve2026112658 bool `json:"CVE-2026-112658"`
 				Cve2026112659 bool `json:"CVE-2026-112659"`
 				Cve2026112660 bool `json:"CVE-2026-112660"`
+				Cve2026112661 bool `json:"CVE-2026-112661"`
+				Cve2026112663 bool `json:"CVE-2026-112663"`
+				Cve2026112664 bool `json:"CVE-2026-112664"`
 				Cve2026112665 bool `json:"CVE-2026-112665"`
 				Cve2026112666 bool `json:"CVE-2026-112666"`
+				Cve2026112667 bool `json:"CVE-2026-112667"`
 				Cve2026112668 bool `json:"CVE-2026-112668"`
 				Cve2026112669 bool `json:"CVE-2026-112669"`
 				Cve2026112670 bool `json:"CVE-2026-112670"`
 				Cve2026112671 bool `json:"CVE-2026-112671"`
 				Cve2026112672 bool `json:"CVE-2026-112672"`
 				Cve2026112673 bool `json:"CVE-2026-112673"`
+				Cve2026112674 bool `json:"CVE-2026-112674"`
 				Cve2026112675 bool `json:"CVE-2026-112675"`
 				Cve2026112676 bool `json:"CVE-2026-112676"`
 				Cve2026112677 bool `json:"CVE-2026-112677"`
@@ -2682,14 +3049,27 @@ type MacOSV1FeedResponse struct {
 				Cve2026112689 bool `json:"CVE-2026-112689"`
 				Cve2026112690 bool `json:"CVE-2026-112690"`
 				Cve2026112693 bool `json:"CVE-2026-112693"`
+				Cve2026112694 bool `json:"CVE-2026-112694"`
 				Cve2026112695 bool `json:"CVE-2026-112695"`
 				Cve2026112696 bool `json:"CVE-2026-112696"`
 				Cve2026112697 bool `json:"CVE-2026-112697"`
 				Cve2026112698 bool `json:"CVE-2026-112698"`
 				Cve2026112699 bool `json:"CVE-2026-112699"`
+				Cve2026112702 bool `json:"CVE-2026-112702"`
 				Cve2026112704 bool `json:"CVE-2026-112704"`
 				Cve2026112705 bool `json:"CVE-2026-112705"`
 				Cve2026112708 bool `json:"CVE-2026-112708"`
+				Cve2026113882 bool `json:"CVE-2026-113882"`
+				Cve2026113884 bool `json:"CVE-2026-113884"`
+				Cve2026113885 bool `json:"CVE-2026-113885"`
+				Cve2026113887 bool `json:"CVE-2026-113887"`
+				Cve2026113888 bool `json:"CVE-2026-113888"`
+				Cve2026113889 bool `json:"CVE-2026-113889"`
+				Cve2026113890 bool `json:"CVE-2026-113890"`
+				Cve2026113891 bool `json:"CVE-2026-113891"`
+				Cve2026113892 bool `json:"CVE-2026-113892"`
+				Cve2026113893 bool `json:"CVE-2026-113893"`
+				Cve2026113894 bool `json:"CVE-2026-113894"`
 				Cve2026113896 bool `json:"CVE-2026-113896"`
 				Cve2026113897 bool `json:"CVE-2026-113897"`
 				Cve2026113898 bool `json:"CVE-2026-113898"`
@@ -2701,9 +3081,23 @@ type MacOSV1FeedResponse struct {
 				Cve2026113907 bool `json:"CVE-2026-113907"`
 				Cve2026113909 bool `json:"CVE-2026-113909"`
 				Cve2026113910 bool `json:"CVE-2026-113910"`
+				Cve2026113911 bool `json:"CVE-2026-113911"`
 				Cve2026113912 bool `json:"CVE-2026-113912"`
 				Cve2026113913 bool `json:"CVE-2026-113913"`
 				Cve2026113915 bool `json:"CVE-2026-113915"`
+				Cve2026113916 bool `json:"CVE-2026-113916"`
+				Cve2026113917 bool `json:"CVE-2026-113917"`
+				Cve2026113918 bool `json:"CVE-2026-113918"`
+				Cve2026113920 bool `json:"CVE-2026-113920"`
+				Cve2026113921 bool `json:"CVE-2026-113921"`
+				Cve2026113923 bool `json:"CVE-2026-113923"`
+				Cve2026113925 bool `json:"CVE-2026-113925"`
+				Cve2026113926 bool `json:"CVE-2026-113926"`
+				Cve2026113927 bool `json:"CVE-2026-113927"`
+				Cve2026113928 bool `json:"CVE-2026-113928"`
+				Cve2026113929 bool `json:"CVE-2026-113929"`
+				Cve2026113930 bool `json:"CVE-2026-113930"`
+				Cve2026113931 bool `json:"CVE-2026-113931"`
 				Cve2026113934 bool `json:"CVE-2026-113934"`
 				Cve2026113935 bool `json:"CVE-2026-113935"`
 				Cve2026113936 bool `json:"CVE-2026-113936"`
@@ -2723,22 +3117,260 @@ type MacOSV1FeedResponse struct {
 				Cve2026113950 bool `json:"CVE-2026-113950"`
 				Cve2026113952 bool `json:"CVE-2026-113952"`
 				Cve2026113953 bool `json:"CVE-2026-113953"`
+				Cve2026113959 bool `json:"CVE-2026-113959"`
 				Cve2026113960 bool `json:"CVE-2026-113960"`
 				Cve2026113961 bool `json:"CVE-2026-113961"`
+				Cve2026113962 bool `json:"CVE-2026-113962"`
 				Cve2026113964 bool `json:"CVE-2026-113964"`
 				Cve2026113965 bool `json:"CVE-2026-113965"`
 				Cve2026113968 bool `json:"CVE-2026-113968"`
 				Cve2026113969 bool `json:"CVE-2026-113969"`
 				Cve2026113970 bool `json:"CVE-2026-113970"`
+				Cve2026113973 bool `json:"CVE-2026-113973"`
+				Cve2026113974 bool `json:"CVE-2026-113974"`
+				Cve2026113975 bool `json:"CVE-2026-113975"`
+				Cve2026113977 bool `json:"CVE-2026-113977"`
+				Cve2026113980 bool `json:"CVE-2026-113980"`
 				Cve2026113987 bool `json:"CVE-2026-113987"`
+				Cve2026113988 bool `json:"CVE-2026-113988"`
+				Cve2026113990 bool `json:"CVE-2026-113990"`
+				Cve2026113992 bool `json:"CVE-2026-113992"`
+				Cve2026113993 bool `json:"CVE-2026-113993"`
+				Cve2026113996 bool `json:"CVE-2026-113996"`
+				Cve2026113998 bool `json:"CVE-2026-113998"`
+				Cve2026113999 bool `json:"CVE-2026-113999"`
+				Cve2026114001 bool `json:"CVE-2026-114001"`
+				Cve2026114002 bool `json:"CVE-2026-114002"`
+				Cve2026114003 bool `json:"CVE-2026-114003"`
+				Cve2026114006 bool `json:"CVE-2026-114006"`
+				Cve2026114007 bool `json:"CVE-2026-114007"`
+				Cve2026114008 bool `json:"CVE-2026-114008"`
+				Cve2026114009 bool `json:"CVE-2026-114009"`
+				Cve2026114013 bool `json:"CVE-2026-114013"`
+				Cve2026114014 bool `json:"CVE-2026-114014"`
+				Cve2026114015 bool `json:"CVE-2026-114015"`
+				Cve2026114016 bool `json:"CVE-2026-114016"`
+				Cve2026114017 bool `json:"CVE-2026-114017"`
+				Cve2026114018 bool `json:"CVE-2026-114018"`
 				Cve2026114021 bool `json:"CVE-2026-114021"`
 				Cve2026114022 bool `json:"CVE-2026-114022"`
 				Cve2026114023 bool `json:"CVE-2026-114023"`
 				Cve2026114024 bool `json:"CVE-2026-114024"`
 				Cve2026114025 bool `json:"CVE-2026-114025"`
 				Cve2026114026 bool `json:"CVE-2026-114026"`
+				Cve2026114027 bool `json:"CVE-2026-114027"`
 				Cve2026114028 bool `json:"CVE-2026-114028"`
+				Cve2026125350 bool `json:"CVE-2026-125350,omitempty"`
+				Cve2026132288 bool `json:"CVE-2026-132288"`
+				Cve2026132289 bool `json:"CVE-2026-132289"`
+				Cve2026132292 bool `json:"CVE-2026-132292"`
+				Cve2026132298 bool `json:"CVE-2026-132298"`
+				Cve2026132301 bool `json:"CVE-2026-132301"`
+				Cve2026132304 bool `json:"CVE-2026-132304"`
+				Cve2026132305 bool `json:"CVE-2026-132305"`
+				Cve2026132306 bool `json:"CVE-2026-132306"`
+				Cve2026132307 bool `json:"CVE-2026-132307"`
+				Cve2026132308 bool `json:"CVE-2026-132308"`
+				Cve2026132309 bool `json:"CVE-2026-132309"`
+				Cve2026132312 bool `json:"CVE-2026-132312"`
+				Cve2026132313 bool `json:"CVE-2026-132313"`
+				Cve2026132314 bool `json:"CVE-2026-132314"`
+				Cve2026132316 bool `json:"CVE-2026-132316"`
+				Cve2026132317 bool `json:"CVE-2026-132317"`
+				Cve2026132318 bool `json:"CVE-2026-132318"`
+				Cve2026132320 bool `json:"CVE-2026-132320"`
+				Cve2026132322 bool `json:"CVE-2026-132322"`
+				Cve2026132323 bool `json:"CVE-2026-132323"`
+				Cve2026132324 bool `json:"CVE-2026-132324"`
+				Cve2026132325 bool `json:"CVE-2026-132325"`
+				Cve2026132327 bool `json:"CVE-2026-132327"`
+				Cve2026132330 bool `json:"CVE-2026-132330"`
+				Cve2026132331 bool `json:"CVE-2026-132331"`
+				Cve2026132332 bool `json:"CVE-2026-132332"`
+				Cve2026132333 bool `json:"CVE-2026-132333"`
+				Cve2026132334 bool `json:"CVE-2026-132334"`
+				Cve2026132335 bool `json:"CVE-2026-132335"`
+				Cve2026132336 bool `json:"CVE-2026-132336"`
+				Cve2026132337 bool `json:"CVE-2026-132337"`
+				Cve2026132338 bool `json:"CVE-2026-132338"`
+				Cve2026132339 bool `json:"CVE-2026-132339"`
+				Cve2026132342 bool `json:"CVE-2026-132342"`
+				Cve2026132343 bool `json:"CVE-2026-132343"`
+				Cve2026132344 bool `json:"CVE-2026-132344"`
+				Cve2026132346 bool `json:"CVE-2026-132346"`
+				Cve2026132348 bool `json:"CVE-2026-132348"`
+				Cve2026132349 bool `json:"CVE-2026-132349"`
+				Cve2026132350 bool `json:"CVE-2026-132350"`
+				Cve2026132352 bool `json:"CVE-2026-132352"`
+				Cve2026132353 bool `json:"CVE-2026-132353"`
+				Cve2026132354 bool `json:"CVE-2026-132354"`
+				Cve2026132355 bool `json:"CVE-2026-132355"`
+				Cve2026132356 bool `json:"CVE-2026-132356"`
+				Cve2026132357 bool `json:"CVE-2026-132357"`
+				Cve2026132358 bool `json:"CVE-2026-132358"`
+				Cve2026132360 bool `json:"CVE-2026-132360"`
+				Cve2026132361 bool `json:"CVE-2026-132361"`
+				Cve2026132362 bool `json:"CVE-2026-132362"`
+				Cve2026132364 bool `json:"CVE-2026-132364"`
+				Cve2026132365 bool `json:"CVE-2026-132365"`
+				Cve2026132366 bool `json:"CVE-2026-132366"`
+				Cve2026132367 bool `json:"CVE-2026-132367"`
+				Cve2026132368 bool `json:"CVE-2026-132368"`
+				Cve2026132369 bool `json:"CVE-2026-132369"`
+				Cve2026132370 bool `json:"CVE-2026-132370"`
+				Cve2026132374 bool `json:"CVE-2026-132374"`
+				Cve2026132375 bool `json:"CVE-2026-132375"`
+				Cve2026132382 bool `json:"CVE-2026-132382"`
+				Cve2026132386 bool `json:"CVE-2026-132386"`
+				Cve2026132387 bool `json:"CVE-2026-132387"`
+				Cve2026132399 bool `json:"CVE-2026-132399"`
+				Cve2026132400 bool `json:"CVE-2026-132400"`
+				Cve2026132401 bool `json:"CVE-2026-132401"`
+				Cve2026132402 bool `json:"CVE-2026-132402"`
+				Cve2026132403 bool `json:"CVE-2026-132403"`
+				Cve2026132404 bool `json:"CVE-2026-132404"`
+				Cve2026132405 bool `json:"CVE-2026-132405"`
+				Cve2026132406 bool `json:"CVE-2026-132406"`
+				Cve2026132407 bool `json:"CVE-2026-132407"`
+				Cve2026132408 bool `json:"CVE-2026-132408"`
+				Cve2026132409 bool `json:"CVE-2026-132409"`
+				Cve2026132410 bool `json:"CVE-2026-132410"`
+				Cve2026132411 bool `json:"CVE-2026-132411"`
+				Cve2026132412 bool `json:"CVE-2026-132412"`
+				Cve2026132414 bool `json:"CVE-2026-132414"`
+				Cve2026132415 bool `json:"CVE-2026-132415"`
+				Cve2026132416 bool `json:"CVE-2026-132416"`
+				Cve2026132418 bool `json:"CVE-2026-132418"`
+				Cve2026132420 bool `json:"CVE-2026-132420"`
+				Cve2026132421 bool `json:"CVE-2026-132421"`
+				Cve2026132424 bool `json:"CVE-2026-132424"`
+				Cve2026132426 bool `json:"CVE-2026-132426"`
+				Cve2026132427 bool `json:"CVE-2026-132427"`
+				Cve2026132429 bool `json:"CVE-2026-132429"`
+				Cve2026132430 bool `json:"CVE-2026-132430"`
+				Cve2026132434 bool `json:"CVE-2026-132434"`
+				Cve2026132436 bool `json:"CVE-2026-132436"`
+				Cve2026132437 bool `json:"CVE-2026-132437"`
+				Cve2026132438 bool `json:"CVE-2026-132438"`
+				Cve2026132439 bool `json:"CVE-2026-132439"`
+				Cve2026132441 bool `json:"CVE-2026-132441"`
+				Cve2026132442 bool `json:"CVE-2026-132442"`
+				Cve2026132443 bool `json:"CVE-2026-132443"`
+				Cve2026132444 bool `json:"CVE-2026-132444"`
+				Cve2026132445 bool `json:"CVE-2026-132445"`
+				Cve2026132447 bool `json:"CVE-2026-132447"`
+				Cve2026132448 bool `json:"CVE-2026-132448"`
+				Cve2026132450 bool `json:"CVE-2026-132450"`
+				Cve2026132452 bool `json:"CVE-2026-132452"`
+				Cve2026132453 bool `json:"CVE-2026-132453"`
+				Cve2026132454 bool `json:"CVE-2026-132454"`
+				Cve2026132456 bool `json:"CVE-2026-132456"`
+				Cve2026132457 bool `json:"CVE-2026-132457"`
+				Cve2026132458 bool `json:"CVE-2026-132458"`
+				Cve2026132459 bool `json:"CVE-2026-132459"`
+				Cve2026132460 bool `json:"CVE-2026-132460"`
+				Cve2026132463 bool `json:"CVE-2026-132463"`
+				Cve2026132464 bool `json:"CVE-2026-132464"`
+				Cve2026132465 bool `json:"CVE-2026-132465"`
+				Cve2026132466 bool `json:"CVE-2026-132466"`
+				Cve2026132467 bool `json:"CVE-2026-132467"`
+				Cve2026132470 bool `json:"CVE-2026-132470"`
+				Cve2026132471 bool `json:"CVE-2026-132471"`
+				Cve2026132473 bool `json:"CVE-2026-132473"`
+				Cve2026132474 bool `json:"CVE-2026-132474"`
 				Cve2026132475 bool `json:"CVE-2026-132475"`
+				Cve2026132477 bool `json:"CVE-2026-132477"`
+				Cve2026132480 bool `json:"CVE-2026-132480"`
+				Cve2026132483 bool `json:"CVE-2026-132483"`
+				Cve2026132484 bool `json:"CVE-2026-132484"`
+				Cve2026132485 bool `json:"CVE-2026-132485"`
+				Cve2026132486 bool `json:"CVE-2026-132486"`
+				Cve2026132487 bool `json:"CVE-2026-132487"`
+				Cve2026132488 bool `json:"CVE-2026-132488"`
+				Cve2026132490 bool `json:"CVE-2026-132490"`
+				Cve2026132491 bool `json:"CVE-2026-132491"`
+				Cve2026132508 bool `json:"CVE-2026-132508"`
+				Cve2026132509 bool `json:"CVE-2026-132509"`
+				Cve2026132510 bool `json:"CVE-2026-132510"`
+				Cve2026132511 bool `json:"CVE-2026-132511"`
+				Cve2026132512 bool `json:"CVE-2026-132512"`
+				Cve2026132513 bool `json:"CVE-2026-132513"`
+				Cve2026132514 bool `json:"CVE-2026-132514"`
+				Cve2026132515 bool `json:"CVE-2026-132515"`
+				Cve2026132517 bool `json:"CVE-2026-132517"`
+				Cve2026132518 bool `json:"CVE-2026-132518"`
+				Cve2026132519 bool `json:"CVE-2026-132519"`
+				Cve2026132520 bool `json:"CVE-2026-132520"`
+				Cve2026132521 bool `json:"CVE-2026-132521"`
+				Cve2026132522 bool `json:"CVE-2026-132522"`
+				Cve2026132524 bool `json:"CVE-2026-132524"`
+				Cve2026132525 bool `json:"CVE-2026-132525"`
+				Cve2026132526 bool `json:"CVE-2026-132526"`
+				Cve2026132527 bool `json:"CVE-2026-132527"`
+				Cve2026132528 bool `json:"CVE-2026-132528"`
+				Cve2026132530 bool `json:"CVE-2026-132530"`
+				Cve2026132531 bool `json:"CVE-2026-132531"`
+				Cve2026132533 bool `json:"CVE-2026-132533"`
+				Cve2026132534 bool `json:"CVE-2026-132534"`
+				Cve2026132537 bool `json:"CVE-2026-132537"`
+				Cve2026132539 bool `json:"CVE-2026-132539"`
+				Cve2026132542 bool `json:"CVE-2026-132542"`
+				Cve2026132543 bool `json:"CVE-2026-132543"`
+				Cve2026132544 bool `json:"CVE-2026-132544"`
+				Cve2026132546 bool `json:"CVE-2026-132546"`
+				Cve2026132549 bool `json:"CVE-2026-132549"`
+				Cve2026132551 bool `json:"CVE-2026-132551"`
+				Cve2026132552 bool `json:"CVE-2026-132552"`
+				Cve2026132553 bool `json:"CVE-2026-132553"`
+				Cve2026132554 bool `json:"CVE-2026-132554"`
+				Cve2026132555 bool `json:"CVE-2026-132555"`
+				Cve2026132556 bool `json:"CVE-2026-132556"`
+				Cve2026132557 bool `json:"CVE-2026-132557"`
+				Cve2026145375 bool `json:"CVE-2026-145375"`
+				Cve2026145376 bool `json:"CVE-2026-145376"`
+				Cve2026145377 bool `json:"CVE-2026-145377"`
+				Cve2026145378 bool `json:"CVE-2026-145378"`
+				Cve2026145379 bool `json:"CVE-2026-145379"`
+				Cve2026145380 bool `json:"CVE-2026-145380"`
+				Cve2026145381 bool `json:"CVE-2026-145381"`
+				Cve2026145383 bool `json:"CVE-2026-145383"`
+				Cve2026145385 bool `json:"CVE-2026-145385"`
+				Cve2026145386 bool `json:"CVE-2026-145386"`
+				Cve2026145387 bool `json:"CVE-2026-145387"`
+				Cve2026145389 bool `json:"CVE-2026-145389"`
+				Cve2026145390 bool `json:"CVE-2026-145390"`
+				Cve2026145391 bool `json:"CVE-2026-145391"`
+				Cve2026145392 bool `json:"CVE-2026-145392"`
+				Cve2026145393 bool `json:"CVE-2026-145393"`
+				Cve2026145396 bool `json:"CVE-2026-145396"`
+				Cve2026145397 bool `json:"CVE-2026-145397"`
+				Cve2026145398 bool `json:"CVE-2026-145398"`
+				Cve2026145400 bool `json:"CVE-2026-145400"`
+				Cve2026145401 bool `json:"CVE-2026-145401"`
+				Cve2026145402 bool `json:"CVE-2026-145402"`
+				Cve2026145403 bool `json:"CVE-2026-145403"`
+				Cve2026145404 bool `json:"CVE-2026-145404"`
+				Cve2026145405 bool `json:"CVE-2026-145405"`
+				Cve2026145406 bool `json:"CVE-2026-145406"`
+				Cve2026145407 bool `json:"CVE-2026-145407"`
+				Cve2026145409 bool `json:"CVE-2026-145409"`
+				Cve2026145410 bool `json:"CVE-2026-145410"`
+				Cve2026145411 bool `json:"CVE-2026-145411"`
+				Cve2026145412 bool `json:"CVE-2026-145412"`
+				Cve2026145415 bool `json:"CVE-2026-145415"`
+				Cve2026145416 bool `json:"CVE-2026-145416"`
+				Cve2026145417 bool `json:"CVE-2026-145417"`
+				Cve2026145419 bool `json:"CVE-2026-145419"`
+				Cve2026145420 bool `json:"CVE-2026-145420"`
+				Cve2026145421 bool `json:"CVE-2026-145421"`
+				Cve2026145424 bool `json:"CVE-2026-145424"`
+				Cve2026145426 bool `json:"CVE-2026-145426"`
+				Cve2026145427 bool `json:"CVE-2026-145427"`
+				Cve2026145430 bool `json:"CVE-2026-145430"`
+				Cve2026145436 bool `json:"CVE-2026-145436"`
+				Cve2026145439 bool `json:"CVE-2026-145439"`
+				Cve2026145441 bool `json:"CVE-2026-145441"`
+				Cve2026145442 bool `json:"CVE-2026-145442"`
 				Cve20261837   bool `json:"CVE-2026-1837"`
 				Cve202620601  bool `json:"CVE-2026-20601"`
 				Cve202620602  bool `json:"CVE-2026-20602"`
@@ -3154,6 +3786,7 @@ type MacOSV1FeedResponse struct {
 				Cve202664703  bool `json:"CVE-2026-64703"`
 				Cve202664704  bool `json:"CVE-2026-64704"`
 				Cve202664705  bool `json:"CVE-2026-64705"`
+				Cve202664706  bool `json:"CVE-2026-64706"`
 				Cve202664707  bool `json:"CVE-2026-64707"`
 				Cve202664708  bool `json:"CVE-2026-64708"`
 				Cve202664709  bool `json:"CVE-2026-64709"`
@@ -3282,10 +3915,13 @@ type MacOSV1FeedResponse struct {
 				Cve202665382  bool `json:"CVE-2026-65382"`
 				Cve202665383  bool `json:"CVE-2026-65383"`
 				Cve202665384  bool `json:"CVE-2026-65384"`
+				Cve202665386  bool `json:"CVE-2026-65386"`
+				Cve202665387  bool `json:"CVE-2026-65387"`
 				Cve202665390  bool `json:"CVE-2026-65390"`
 				Cve202665391  bool `json:"CVE-2026-65391"`
 				Cve202665392  bool `json:"CVE-2026-65392"`
 				Cve202665393  bool `json:"CVE-2026-65393"`
+				Cve202665394  bool `json:"CVE-2026-65394"`
 				Cve202665395  bool `json:"CVE-2026-65395"`
 				Cve202665396  bool `json:"CVE-2026-65396"`
 				Cve202665397  bool `json:"CVE-2026-65397"`
@@ -3366,6 +4002,7 @@ type MacOSV1FeedResponse struct {
 				Cve202684554  bool `json:"CVE-2026-84554"`
 				Cve202684555  bool `json:"CVE-2026-84555"`
 				Cve202684556  bool `json:"CVE-2026-84556"`
+				Cve202684557  bool `json:"CVE-2026-84557"`
 				Cve202684558  bool `json:"CVE-2026-84558"`
 				Cve202684559  bool `json:"CVE-2026-84559"`
 				Cve202684560  bool `json:"CVE-2026-84560"`
@@ -3409,6 +4046,7 @@ type MacOSV1FeedResponse struct {
 				Cve202684604  bool `json:"CVE-2026-84604"`
 				Cve202684606  bool `json:"CVE-2026-84606"`
 				Cve202684607  bool `json:"CVE-2026-84607"`
+				Cve202684608  bool `json:"CVE-2026-84608"`
 				Cve202684609  bool `json:"CVE-2026-84609"`
 				Cve202684610  bool `json:"CVE-2026-84610"`
 				Cve202684611  bool `json:"CVE-2026-84611"`
@@ -3507,7 +4145,9 @@ type MacOSV1FeedResponse struct {
 				Cve202686976  bool `json:"CVE-2026-86976"`
 				Cve202686978  bool `json:"CVE-2026-86978"`
 				Cve202686979  bool `json:"CVE-2026-86979"`
+				Cve202686980  bool `json:"CVE-2026-86980"`
 				Cve202686981  bool `json:"CVE-2026-86981"`
+				Cve202686982  bool `json:"CVE-2026-86982"`
 				Cve202686984  bool `json:"CVE-2026-86984"`
 				Cve202686985  bool `json:"CVE-2026-86985"`
 				Cve202686986  bool `json:"CVE-2026-86986"`

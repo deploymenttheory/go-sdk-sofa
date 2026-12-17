@@ -85,6 +85,26 @@ type WatchOSV2FeedResponse struct {
 				VendorProject              string `json:"VendorProject"`
 			} `json:"KEV"`
 		} `json:"CVE-2026-111497"`
+		Cve2026112411 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-112411"`
+		Cve2026112419 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-112419"`
 		Cve2026112432 struct {
 			Apple struct {
 				Advisory     string `json:"Advisory"`
@@ -105,6 +125,16 @@ type WatchOSV2FeedResponse struct {
 			} `json:"Apple"`
 			Exploited bool `json:"Exploited"`
 		} `json:"CVE-2026-112446"`
+		Cve2026112450 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-112450"`
 		Cve2026112454 struct {
 			Apple struct {
 				Advisory     string `json:"Advisory"`
@@ -135,6 +165,16 @@ type WatchOSV2FeedResponse struct {
 			} `json:"Apple"`
 			Exploited bool `json:"Exploited"`
 		} `json:"CVE-2026-112459"`
+		Cve2026112463 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-112463"`
 		Cve2026112466 struct {
 			Apple struct {
 				Advisory     string `json:"Advisory"`
@@ -185,6 +225,16 @@ type WatchOSV2FeedResponse struct {
 			} `json:"Apple"`
 			Exploited bool `json:"Exploited"`
 		} `json:"CVE-2026-112477"`
+		Cve2026112490 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-112490"`
 		Cve2026112501 struct {
 			Apple struct {
 				Advisory     string `json:"Advisory"`
@@ -445,6 +495,16 @@ type WatchOSV2FeedResponse struct {
 			} `json:"Apple"`
 			Exploited bool `json:"Exploited"`
 		} `json:"CVE-2026-112656"`
+		Cve2026112657 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-112657"`
 		Cve2026112665 struct {
 			Apple struct {
 				Advisory     string `json:"Advisory"`
@@ -555,6 +615,16 @@ type WatchOSV2FeedResponse struct {
 			} `json:"Apple"`
 			Exploited bool `json:"Exploited"`
 		} `json:"CVE-2026-112692"`
+		Cve2026112694 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-112694"`
 		Cve2026112697 struct {
 			Apple struct {
 				Advisory     string `json:"Advisory"`
@@ -575,6 +645,16 @@ type WatchOSV2FeedResponse struct {
 			} `json:"Apple"`
 			Exploited bool `json:"Exploited"`
 		} `json:"CVE-2026-112706"`
+		Cve2026113882 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-113882"`
 		Cve2026113898 struct {
 			Apple struct {
 				Advisory     string `json:"Advisory"`
@@ -625,6 +705,56 @@ type WatchOSV2FeedResponse struct {
 			} `json:"Apple"`
 			Exploited bool `json:"Exploited"`
 		} `json:"CVE-2026-113915"`
+		Cve2026113920 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-113920"`
+		Cve2026113926 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-113926"`
+		Cve2026113927 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-113927"`
+		Cve2026113928 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-113928"`
+		Cve2026113931 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-113931"`
 		Cve2026113950 struct {
 			Apple struct {
 				Advisory     string `json:"Advisory"`
@@ -715,6 +845,596 @@ type WatchOSV2FeedResponse struct {
 			} `json:"Apple"`
 			Exploited bool `json:"Exploited"`
 		} `json:"CVE-2026-113970"`
+		Cve2026113973 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-113973"`
+		Cve2026113975 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-113975"`
+		Cve2026113977 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-113977"`
+		Cve2026113987 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-113987"`
+		Cve2026114001 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-114001"`
+		Cve2026114024 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-114024"`
+		Cve2026114026 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-114026"`
+		Cve2026132313 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132313"`
+		Cve2026132330 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132330"`
+		Cve2026132349 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132349"`
+		Cve2026132350 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132350"`
+		Cve2026132369 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132369"`
+		Cve2026132386 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132386"`
+		Cve2026132402 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132402"`
+		Cve2026132408 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132408"`
+		Cve2026132409 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132409"`
+		Cve2026132416 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132416"`
+		Cve2026132418 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132418"`
+		Cve2026132427 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132427"`
+		Cve2026132439 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132439"`
+		Cve2026132441 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132441"`
+		Cve2026132442 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132442"`
+		Cve2026132445 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132445"`
+		Cve2026132463 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132463"`
+		Cve2026132465 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132465"`
+		Cve2026132467 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132467"`
+		Cve2026132470 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132470"`
+		Cve2026132490 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132490"`
+		Cve2026132500 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132500"`
+		Cve2026132505 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132505"`
+		Cve2026132509 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132509"`
+		Cve2026132512 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132512"`
+		Cve2026132514 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132514"`
+		Cve2026132515 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132515"`
+		Cve2026132521 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132521"`
+		Cve2026132524 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132524"`
+		Cve2026132526 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132526"`
+		Cve2026132530 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132530"`
+		Cve2026132531 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132531"`
+		Cve2026132534 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132534"`
+		Cve2026132537 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132537"`
+		Cve2026132549 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132549"`
+		Cve2026132552 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132552"`
+		Cve2026132555 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132555"`
+		Cve2026132557 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-132557"`
+		Cve2026145386 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-145386"`
+		Cve2026145396 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-145396"`
+		Cve2026145398 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-145398"`
+		Cve2026145400 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-145400"`
+		Cve2026145401 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-145401"`
+		Cve2026145402 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-145402"`
+		Cve2026145403 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-145403"`
+		Cve2026145410 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-145410"`
+		Cve2026145421 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-145421"`
+		Cve2026145424 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-145424"`
+		Cve2026145427 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-145427"`
+		Cve2026145436 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-145436"`
+		Cve2026145439 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-145439"`
+		Cve2026145441 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-145441"`
 		Cve202620649 struct {
 			Apple struct {
 				Advisory     string `json:"Advisory"`
@@ -1119,6 +1839,16 @@ type WatchOSV2FeedResponse struct {
 			} `json:"Apple"`
 			Exploited bool `json:"Exploited"`
 		} `json:"CVE-2026-65385"`
+		Cve202665387 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-65387"`
 		Cve202665390 struct {
 			Apple struct {
 				Advisory     string `json:"Advisory"`
@@ -1929,6 +2659,16 @@ type WatchOSV2FeedResponse struct {
 			} `json:"Apple"`
 			Exploited bool `json:"Exploited"`
 		} `json:"CVE-2026-86975"`
+		Cve202686980 struct {
+			Apple struct {
+				Advisory     string `json:"Advisory"`
+				AvailableFor string `json:"AvailableFor"`
+				Component    string `json:"Component"`
+				Description  string `json:"Description"`
+				Impact       string `json:"Impact"`
+			} `json:"Apple"`
+			Exploited bool `json:"Exploited"`
+		} `json:"CVE-2026-86980"`
 		Cve202686988 struct {
 			Apple struct {
 				Advisory     string `json:"Advisory"`
@@ -1996,7 +2736,7 @@ type WatchOSV2FeedResponse struct {
 	OSName     string    `json:"OSName"`
 	OSVersions []struct {
 		Latest struct {
-			ActivelyExploitedCvEs []string `json:"ActivelyExploitedCVEs"`
+			ActivelyExploitedCvEs []interface{} `json:"ActivelyExploitedCVEs"`
 			Advisory              struct {
 				AvailableFor string    `json:"AvailableFor"`
 				Csaf         string    `json:"CSAF"`
@@ -2011,19 +2751,72 @@ type WatchOSV2FeedResponse struct {
 			AllBuilds []string `json:"AllBuilds"`
 			Build     string   `json:"Build"`
 			CvEs      struct {
-				Cve2026111497 *struct {
-					ActivelyExploited bool   `json:"ActivelyExploited"`
-					InKev             bool   `json:"InKEV"`
-					Nisturl           string `json:"NISTURL"`
-				} `json:"CVE-2026-111497,omitempty"`
-				Cve2026113960 *struct{} `json:"CVE-2026-113960,omitempty"`
-				Cve2026113961 *struct{} `json:"CVE-2026-113961,omitempty"`
-				Cve2026113963 *struct{} `json:"CVE-2026-113963,omitempty"`
-				Cve2026113964 struct{}  `json:"CVE-2026-113964"`
-				Cve2026113965 struct{}  `json:"CVE-2026-113965"`
-				Cve2026113968 struct{}  `json:"CVE-2026-113968"`
-				Cve2026113969 struct{}  `json:"CVE-2026-113969"`
-				Cve2026113970 struct{}  `json:"CVE-2026-113970"`
+				Cve2026112411 *struct{} `json:"CVE-2026-112411,omitempty"`
+				Cve2026113882 *struct{} `json:"CVE-2026-113882,omitempty"`
+				Cve2026113920 *struct{} `json:"CVE-2026-113920,omitempty"`
+				Cve2026113926 *struct{} `json:"CVE-2026-113926,omitempty"`
+				Cve2026113927 *struct{} `json:"CVE-2026-113927,omitempty"`
+				Cve2026113928 *struct{} `json:"CVE-2026-113928,omitempty"`
+				Cve2026113931 *struct{} `json:"CVE-2026-113931,omitempty"`
+				Cve2026113964 *struct{} `json:"CVE-2026-113964,omitempty"`
+				Cve2026113965 *struct{} `json:"CVE-2026-113965,omitempty"`
+				Cve2026113968 *struct{} `json:"CVE-2026-113968,omitempty"`
+				Cve2026113969 *struct{} `json:"CVE-2026-113969,omitempty"`
+				Cve2026113970 *struct{} `json:"CVE-2026-113970,omitempty"`
+				Cve2026113973 *struct{} `json:"CVE-2026-113973,omitempty"`
+				Cve2026113975 *struct{} `json:"CVE-2026-113975,omitempty"`
+				Cve2026113977 *struct{} `json:"CVE-2026-113977,omitempty"`
+				Cve2026114001 *struct{} `json:"CVE-2026-114001,omitempty"`
+				Cve2026132313 *struct{} `json:"CVE-2026-132313,omitempty"`
+				Cve2026132330 *struct{} `json:"CVE-2026-132330,omitempty"`
+				Cve2026132349 *struct{} `json:"CVE-2026-132349,omitempty"`
+				Cve2026132350 *struct{} `json:"CVE-2026-132350,omitempty"`
+				Cve2026132369 *struct{} `json:"CVE-2026-132369,omitempty"`
+				Cve2026132386 *struct{} `json:"CVE-2026-132386,omitempty"`
+				Cve2026132402 *struct{} `json:"CVE-2026-132402,omitempty"`
+				Cve2026132408 *struct{} `json:"CVE-2026-132408,omitempty"`
+				Cve2026132409 *struct{} `json:"CVE-2026-132409,omitempty"`
+				Cve2026132416 *struct{} `json:"CVE-2026-132416,omitempty"`
+				Cve2026132418 *struct{} `json:"CVE-2026-132418,omitempty"`
+				Cve2026132427 *struct{} `json:"CVE-2026-132427,omitempty"`
+				Cve2026132439 *struct{} `json:"CVE-2026-132439,omitempty"`
+				Cve2026132441 *struct{} `json:"CVE-2026-132441,omitempty"`
+				Cve2026132442 *struct{} `json:"CVE-2026-132442,omitempty"`
+				Cve2026132445 *struct{} `json:"CVE-2026-132445,omitempty"`
+				Cve2026132463 *struct{} `json:"CVE-2026-132463,omitempty"`
+				Cve2026132465 *struct{} `json:"CVE-2026-132465,omitempty"`
+				Cve2026132467 *struct{} `json:"CVE-2026-132467,omitempty"`
+				Cve2026132470 *struct{} `json:"CVE-2026-132470,omitempty"`
+				Cve2026132490 *struct{} `json:"CVE-2026-132490,omitempty"`
+				Cve2026132509 *struct{} `json:"CVE-2026-132509,omitempty"`
+				Cve2026132512 *struct{} `json:"CVE-2026-132512,omitempty"`
+				Cve2026132514 *struct{} `json:"CVE-2026-132514,omitempty"`
+				Cve2026132515 *struct{} `json:"CVE-2026-132515,omitempty"`
+				Cve2026132521 *struct{} `json:"CVE-2026-132521,omitempty"`
+				Cve2026132524 *struct{} `json:"CVE-2026-132524,omitempty"`
+				Cve2026132526 *struct{} `json:"CVE-2026-132526,omitempty"`
+				Cve2026132530 *struct{} `json:"CVE-2026-132530,omitempty"`
+				Cve2026132531 *struct{} `json:"CVE-2026-132531,omitempty"`
+				Cve2026132534 *struct{} `json:"CVE-2026-132534,omitempty"`
+				Cve2026132537 *struct{} `json:"CVE-2026-132537,omitempty"`
+				Cve2026132549 *struct{} `json:"CVE-2026-132549,omitempty"`
+				Cve2026132552 *struct{} `json:"CVE-2026-132552,omitempty"`
+				Cve2026132555 *struct{} `json:"CVE-2026-132555,omitempty"`
+				Cve2026132557 *struct{} `json:"CVE-2026-132557,omitempty"`
+				Cve2026145386 *struct{} `json:"CVE-2026-145386,omitempty"`
+				Cve2026145396 *struct{} `json:"CVE-2026-145396,omitempty"`
+				Cve2026145398 *struct{} `json:"CVE-2026-145398,omitempty"`
+				Cve2026145400 *struct{} `json:"CVE-2026-145400,omitempty"`
+				Cve2026145401 *struct{} `json:"CVE-2026-145401,omitempty"`
+				Cve2026145402 *struct{} `json:"CVE-2026-145402,omitempty"`
+				Cve2026145403 *struct{} `json:"CVE-2026-145403,omitempty"`
+				Cve2026145410 *struct{} `json:"CVE-2026-145410,omitempty"`
+				Cve2026145421 *struct{} `json:"CVE-2026-145421,omitempty"`
+				Cve2026145424 *struct{} `json:"CVE-2026-145424,omitempty"`
+				Cve2026145427 *struct{} `json:"CVE-2026-145427,omitempty"`
+				Cve2026145436 *struct{} `json:"CVE-2026-145436,omitempty"`
+				Cve2026145439 *struct{} `json:"CVE-2026-145439,omitempty"`
+				Cve2026145441 *struct{} `json:"CVE-2026-145441,omitempty"`
 			} `json:"CVEs"`
 			DaysSincePreviousRelease int       `json:"DaysSincePreviousRelease"`
 			ExpirationDate           string    `json:"ExpirationDate"`
@@ -2040,14 +2833,13 @@ type WatchOSV2FeedResponse struct {
 				Priority       string `json:"Priority"`
 				Recommendation string `json:"Recommendation"`
 				Stats          struct {
-					Critical           int `json:"Critical"`
-					Exploited          int `json:"Exploited"`
-					ExploitedElsewhere int `json:"ExploitedElsewhere,omitempty"`
-					High               int `json:"High"`
-					Low                int `json:"Low"`
-					Medium             int `json:"Medium"`
-					Remote             int `json:"Remote"`
-					Total              int `json:"Total"`
+					Critical  int `json:"Critical"`
+					Exploited int `json:"Exploited"`
+					High      int `json:"High"`
+					Low       int `json:"Low"`
+					Medium    int `json:"Medium"`
+					Remote    int `json:"Remote"`
+					Total     int `json:"Total"`
 				} `json:"Stats"`
 				Summary string `json:"Summary"`
 			} `json:"UpdateSummary"`
@@ -2181,16 +2973,21 @@ type WatchOSV2FeedResponse struct {
 					InKev             bool   `json:"InKEV"`
 					Nisturl           string `json:"NISTURL"`
 				} `json:"CVE-2026-111497,omitempty"`
+				Cve2026112411 *struct{} `json:"CVE-2026-112411,omitempty"`
+				Cve2026112419 *struct{} `json:"CVE-2026-112419,omitempty"`
 				Cve2026112432 *struct{} `json:"CVE-2026-112432,omitempty"`
 				Cve2026112446 *struct{} `json:"CVE-2026-112446,omitempty"`
+				Cve2026112450 *struct{} `json:"CVE-2026-112450,omitempty"`
 				Cve2026112454 *struct{} `json:"CVE-2026-112454,omitempty"`
 				Cve2026112455 *struct{} `json:"CVE-2026-112455,omitempty"`
 				Cve2026112459 *struct{} `json:"CVE-2026-112459,omitempty"`
+				Cve2026112463 *struct{} `json:"CVE-2026-112463,omitempty"`
 				Cve2026112466 *struct{} `json:"CVE-2026-112466,omitempty"`
 				Cve2026112470 *struct{} `json:"CVE-2026-112470,omitempty"`
 				Cve2026112474 *struct{} `json:"CVE-2026-112474,omitempty"`
 				Cve2026112476 *struct{} `json:"CVE-2026-112476,omitempty"`
 				Cve2026112477 *struct{} `json:"CVE-2026-112477,omitempty"`
+				Cve2026112490 *struct{} `json:"CVE-2026-112490,omitempty"`
 				Cve2026112501 *struct{} `json:"CVE-2026-112501,omitempty"`
 				Cve2026112514 *struct{} `json:"CVE-2026-112514,omitempty"`
 				Cve2026112515 *struct{} `json:"CVE-2026-112515,omitempty"`
@@ -2217,6 +3014,7 @@ type WatchOSV2FeedResponse struct {
 				Cve2026112640 *struct{} `json:"CVE-2026-112640,omitempty"`
 				Cve2026112655 *struct{} `json:"CVE-2026-112655,omitempty"`
 				Cve2026112656 *struct{} `json:"CVE-2026-112656,omitempty"`
+				Cve2026112657 *struct{} `json:"CVE-2026-112657,omitempty"`
 				Cve2026112665 *struct{} `json:"CVE-2026-112665,omitempty"`
 				Cve2026112666 *struct{} `json:"CVE-2026-112666,omitempty"`
 				Cve2026112669 *struct{} `json:"CVE-2026-112669,omitempty"`
@@ -2228,13 +3026,20 @@ type WatchOSV2FeedResponse struct {
 				Cve2026112686 *struct{} `json:"CVE-2026-112686,omitempty"`
 				Cve2026112691 *struct{} `json:"CVE-2026-112691,omitempty"`
 				Cve2026112692 *struct{} `json:"CVE-2026-112692,omitempty"`
+				Cve2026112694 *struct{} `json:"CVE-2026-112694,omitempty"`
 				Cve2026112697 *struct{} `json:"CVE-2026-112697,omitempty"`
 				Cve2026112706 *struct{} `json:"CVE-2026-112706,omitempty"`
+				Cve2026113882 *struct{} `json:"CVE-2026-113882,omitempty"`
 				Cve2026113898 *struct{} `json:"CVE-2026-113898,omitempty"`
 				Cve2026113904 *struct{} `json:"CVE-2026-113904,omitempty"`
 				Cve2026113907 *struct{} `json:"CVE-2026-113907,omitempty"`
 				Cve2026113910 *struct{} `json:"CVE-2026-113910,omitempty"`
 				Cve2026113915 *struct{} `json:"CVE-2026-113915,omitempty"`
+				Cve2026113920 *struct{} `json:"CVE-2026-113920,omitempty"`
+				Cve2026113926 *struct{} `json:"CVE-2026-113926,omitempty"`
+				Cve2026113927 *struct{} `json:"CVE-2026-113927,omitempty"`
+				Cve2026113928 *struct{} `json:"CVE-2026-113928,omitempty"`
+				Cve2026113931 *struct{} `json:"CVE-2026-113931,omitempty"`
 				Cve2026113950 *struct{} `json:"CVE-2026-113950,omitempty"`
 				Cve2026113960 *struct{} `json:"CVE-2026-113960,omitempty"`
 				Cve2026113961 *struct{} `json:"CVE-2026-113961,omitempty"`
@@ -2244,9 +3049,65 @@ type WatchOSV2FeedResponse struct {
 				Cve2026113968 *struct{} `json:"CVE-2026-113968,omitempty"`
 				Cve2026113969 *struct{} `json:"CVE-2026-113969,omitempty"`
 				Cve2026113970 *struct{} `json:"CVE-2026-113970,omitempty"`
+				Cve2026113973 *struct{} `json:"CVE-2026-113973,omitempty"`
+				Cve2026113975 *struct{} `json:"CVE-2026-113975,omitempty"`
+				Cve2026113977 *struct{} `json:"CVE-2026-113977,omitempty"`
 				Cve2026113987 *struct{} `json:"CVE-2026-113987,omitempty"`
+				Cve2026114001 *struct{} `json:"CVE-2026-114001,omitempty"`
 				Cve2026114024 *struct{} `json:"CVE-2026-114024,omitempty"`
 				Cve2026114026 *struct{} `json:"CVE-2026-114026,omitempty"`
+				Cve2026132313 *struct{} `json:"CVE-2026-132313,omitempty"`
+				Cve2026132330 *struct{} `json:"CVE-2026-132330,omitempty"`
+				Cve2026132349 *struct{} `json:"CVE-2026-132349,omitempty"`
+				Cve2026132350 *struct{} `json:"CVE-2026-132350,omitempty"`
+				Cve2026132369 *struct{} `json:"CVE-2026-132369,omitempty"`
+				Cve2026132386 *struct{} `json:"CVE-2026-132386,omitempty"`
+				Cve2026132402 *struct{} `json:"CVE-2026-132402,omitempty"`
+				Cve2026132408 *struct{} `json:"CVE-2026-132408,omitempty"`
+				Cve2026132409 *struct{} `json:"CVE-2026-132409,omitempty"`
+				Cve2026132416 *struct{} `json:"CVE-2026-132416,omitempty"`
+				Cve2026132418 *struct{} `json:"CVE-2026-132418,omitempty"`
+				Cve2026132427 *struct{} `json:"CVE-2026-132427,omitempty"`
+				Cve2026132439 *struct{} `json:"CVE-2026-132439,omitempty"`
+				Cve2026132441 *struct{} `json:"CVE-2026-132441,omitempty"`
+				Cve2026132442 *struct{} `json:"CVE-2026-132442,omitempty"`
+				Cve2026132445 *struct{} `json:"CVE-2026-132445,omitempty"`
+				Cve2026132463 *struct{} `json:"CVE-2026-132463,omitempty"`
+				Cve2026132465 *struct{} `json:"CVE-2026-132465,omitempty"`
+				Cve2026132467 *struct{} `json:"CVE-2026-132467,omitempty"`
+				Cve2026132470 *struct{} `json:"CVE-2026-132470,omitempty"`
+				Cve2026132490 *struct{} `json:"CVE-2026-132490,omitempty"`
+				Cve2026132500 *struct{} `json:"CVE-2026-132500,omitempty"`
+				Cve2026132505 *struct{} `json:"CVE-2026-132505,omitempty"`
+				Cve2026132509 *struct{} `json:"CVE-2026-132509,omitempty"`
+				Cve2026132512 *struct{} `json:"CVE-2026-132512,omitempty"`
+				Cve2026132514 *struct{} `json:"CVE-2026-132514,omitempty"`
+				Cve2026132515 *struct{} `json:"CVE-2026-132515,omitempty"`
+				Cve2026132521 *struct{} `json:"CVE-2026-132521,omitempty"`
+				Cve2026132524 *struct{} `json:"CVE-2026-132524,omitempty"`
+				Cve2026132526 *struct{} `json:"CVE-2026-132526,omitempty"`
+				Cve2026132530 *struct{} `json:"CVE-2026-132530,omitempty"`
+				Cve2026132531 *struct{} `json:"CVE-2026-132531,omitempty"`
+				Cve2026132534 *struct{} `json:"CVE-2026-132534,omitempty"`
+				Cve2026132537 *struct{} `json:"CVE-2026-132537,omitempty"`
+				Cve2026132549 *struct{} `json:"CVE-2026-132549,omitempty"`
+				Cve2026132552 *struct{} `json:"CVE-2026-132552,omitempty"`
+				Cve2026132555 *struct{} `json:"CVE-2026-132555,omitempty"`
+				Cve2026132557 *struct{} `json:"CVE-2026-132557,omitempty"`
+				Cve2026145386 *struct{} `json:"CVE-2026-145386,omitempty"`
+				Cve2026145396 *struct{} `json:"CVE-2026-145396,omitempty"`
+				Cve2026145398 *struct{} `json:"CVE-2026-145398,omitempty"`
+				Cve2026145400 *struct{} `json:"CVE-2026-145400,omitempty"`
+				Cve2026145401 *struct{} `json:"CVE-2026-145401,omitempty"`
+				Cve2026145402 *struct{} `json:"CVE-2026-145402,omitempty"`
+				Cve2026145403 *struct{} `json:"CVE-2026-145403,omitempty"`
+				Cve2026145410 *struct{} `json:"CVE-2026-145410,omitempty"`
+				Cve2026145421 *struct{} `json:"CVE-2026-145421,omitempty"`
+				Cve2026145424 *struct{} `json:"CVE-2026-145424,omitempty"`
+				Cve2026145427 *struct{} `json:"CVE-2026-145427,omitempty"`
+				Cve2026145436 *struct{} `json:"CVE-2026-145436,omitempty"`
+				Cve2026145439 *struct{} `json:"CVE-2026-145439,omitempty"`
+				Cve2026145441 *struct{} `json:"CVE-2026-145441,omitempty"`
 				Cve20261837   *struct{} `json:"CVE-2026-1837,omitempty"`
 				Cve202620609  *struct{} `json:"CVE-2026-20609,omitempty"`
 				Cve202620611  *struct{} `json:"CVE-2026-20611,omitempty"`
@@ -2470,6 +3331,7 @@ type WatchOSV2FeedResponse struct {
 				Cve202665371 *struct{} `json:"CVE-2026-65371,omitempty"`
 				Cve202665377 *struct{} `json:"CVE-2026-65377,omitempty"`
 				Cve202665385 *struct{} `json:"CVE-2026-65385,omitempty"`
+				Cve202665387 *struct{} `json:"CVE-2026-65387,omitempty"`
 				Cve202665390 *struct{} `json:"CVE-2026-65390,omitempty"`
 				Cve202665391 *struct{} `json:"CVE-2026-65391,omitempty"`
 				Cve202665398 *struct{} `json:"CVE-2026-65398,omitempty"`
@@ -2551,6 +3413,7 @@ type WatchOSV2FeedResponse struct {
 				Cve202686970 *struct{} `json:"CVE-2026-86970,omitempty"`
 				Cve202686972 *struct{} `json:"CVE-2026-86972,omitempty"`
 				Cve202686975 *struct{} `json:"CVE-2026-86975,omitempty"`
+				Cve202686980 *struct{} `json:"CVE-2026-86980,omitempty"`
 				Cve202686988 *struct{} `json:"CVE-2026-86988,omitempty"`
 				Cve202686992 *struct{} `json:"CVE-2026-86992,omitempty"`
 			} `json:"CVEs"`
